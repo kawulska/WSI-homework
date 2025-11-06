@@ -40,17 +40,18 @@ def evaluate(q, population):
     return np.array([q(ind) for ind in population])
 
 #Znajduje najlepszego osobnika z populacji, zwraca jego indeks i wartość
-def find_best(population, fitness_values):
-    idx_best = np.argmax(fitness_values)
-    return population[idx_best], fitness_values[idx_best]
+def find_best(population, o):
+    idx_best = np.argmax(o)
+    return population[idx_best], o[idx_best]
 
 #Selekcja ruletkowa
-def roulette_selection(population, fitness_values, mu):
-    f = fitness_values - np.min(fitness_values) + 1e-9
+def roulette_selection(population, o, mu):
+    f = o - np.min(o) + 1e-9
     p = f / np.sum(f)
     idx = np.random.choice(len(population), size=mu, p=p)
     return population[idx]
 
+#Murtacja z zadanym prawdopodobieństwem
 def mutation(M, p_m):
     mask = np.random.rand(*M.shape) < p_m
     M[mask] = 1 - M[mask]
