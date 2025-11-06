@@ -16,7 +16,7 @@ o_l = np.random.randint(0, 2, size=(1, 400))
 result = functions.calc_target(o_l)
 print("Losowe rozwiązanie ",result)
 
-# Uruchomienie 10 modeli z losowymi ziarnami
+# Uruchomienie 10 modeli z losowymi   ziarnami
 results = []
 for i in range(10):
     seed = random.randint(0,100)
