@@ -5,7 +5,7 @@ from functions import genetic_algorithm
 class Solver_ga(Solver):
     def __init__(self, q, g_l, mu, p_m, p_c, t_max, seed=None):
         self.q = q          # funkcja celu
-        self.g_l = g_l      # długość genomu
+        self.g_l = g_l      # długość     enomu
         self.mu = mu        # rozmiar populacji
         self.p_m = p_m      # prawdopodobieństwo mutacji
         self.p_c = p_c      # prawdopodobieństwo krzyżowania

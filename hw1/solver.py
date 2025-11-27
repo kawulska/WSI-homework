@@ -6,7 +6,7 @@ class Solver(ABC):
 
     @abstractmethod
     def get_parameters(self):
-        """Returns a dictionary of hyperparameters"""
+        """Returns a dictionary of hyperparameters """
         ...
 
     @abstractmethod
